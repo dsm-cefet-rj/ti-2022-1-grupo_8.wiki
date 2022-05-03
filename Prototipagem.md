@@ -7,12 +7,16 @@ Pizzaria ON! - Vendas de pizzas online com sistema customizado.
 A fim de atender melhor seus clientes, uma pizzaria decide abrir um sistema online de vendas de suas pizzas. Com o advento da pandemia de COVID-19, diversos estabelecimentos do meio comercial, principalmente àqueles de vendas alimentício, passaram a investir no comércio online e nos deliveries para trazer segurança para o cliente. Um aplicativo de vendas de pizza customizado e feito para exclusivamente para a pizzaria. A Pizza poderá ser customizada da forma que o cliente quiser e ainda sairá com o preço na hora que o usuário digitar/selecionar o que ele quer.
 
 ## Processo de Negócio Principal
-O usuário entra no sistema e escolhe uma pizza, separada por sabores e tamanho, que será catalogada por um administrador da pizzaria. A partir do momento em que ele escolhe a Pizza, aparecerá uma tela com onde ele poderá fazer comentários e o preço também estará ao lado. O usuário deverá confirmar a compra da Pizza e o meio de pagamento, que terá um menu de opções. Após a seleção d
+O usuário entra no sistema e escolhe uma pizza, separada por sabores e tamanho, que será catalogada por um administrador da pizzaria. O cliente poderá customizar sua pizza. A partir do momento em que ele escolhe a Pizza, aparecerá uma tela com onde ele poderá fazer comentários e o preço também estará ao lado. O usuário deverá confirmar a compra da Pizza e o meio de pagamento, que terá um menu de opções. Após a confirmação do pagamento, o cliente será notificado e mostrará o tempo até a pizza ficar pronta.
 ## Entidades
-Cliente, produto, pizza e ingredientes.
+
+* Cliente
+* Produto
+* Pizza 
+* ingredientes
 ## Casos de uso
 
-* Cadastrar Cliente
-* Manter Produto
-* Manter Pizza
-* Manter Ingredientes
+* Cadastrar Cliente (**CRUD**)
+* Manter Produto **(CRUD**)
+* Manter Pizza (CRUD)
+* Manter Ingredientes (CRUD)
