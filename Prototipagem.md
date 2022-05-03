@@ -17,6 +17,6 @@ O usuário entra no sistema e escolhe uma pizza, separada por sabores e tamanho,
 ## Casos de uso
 
 * Cadastrar Cliente (**CRUD**)
-* Manter Produto **(CRUD**)
-* Manter Pizza (CRUD)
-* Manter Ingredientes (CRUD)
+* Manter Produto (**CRUD**)
+* Manter Pizza (**CRUD**)
+* Manter Ingredientes (**CRUD**)
