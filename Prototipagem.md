@@ -12,7 +12,7 @@ O usuário entra no sistema e escolhe uma pizza, separada por sabores e tamanho,
 Cliente, produto, pizza e ingredientes.
 ## Casos de uso
 
-Cadastrar Cliente
-Manter Produto
-Manter Pizza
-Manter Ingredientes
+* Cadastrar Cliente
+* Manter Produto
+* Manter Pizza
+* Manter Ingredientes
