@@ -16,7 +16,29 @@ O usuário entra no sistema e escolhe uma pizza, separada por sabores e tamanho,
 * ingredientes (Bernado)
 ## Casos de uso
 
-* Cadastrar Cliente (**CRUD**)
+* Manter Cliente (**CRUD**)
 * Manter Produto (**CRUD**)
 * Manter Pizza (**CRUD**)
 * Manter Ingredientes (**CRUD**)
+* Manter Carrinho
+*
+
+## Matrix CRUD
+Casos de Uso | Cliente | Administrador
+--------- | ------ | ------
+Manter Cliente  |   | CRUD
+Manter Produto  | R | CRUD
+Manter Pizza   | R| CRUD
+Manter Ingredientes |R| CRUD
+Manter Carrinho |R| CRUD
+
+
+## Matriz RACI
+
+Casos de Uso | Cliente | Administrador
+--------- | ------ | ------
+Manter Cliente     | I | R / A 
+Manter Produto    | I | R / A 
+Manter Pizza    | I | R / A 
+Manter Ingredientes | I | R / A 
+Manter Carrinho | I | R / A
