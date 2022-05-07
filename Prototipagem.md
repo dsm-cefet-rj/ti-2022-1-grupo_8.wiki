@@ -10,10 +10,10 @@ A fim de atender melhor seus clientes, uma pizzaria decide abrir um sistema onli
 O usuário entra no sistema e escolhe uma pizza, separada por sabores e tamanho, que será catalogada por um administrador da pizzaria. O cliente poderá customizar sua pizza. A partir do momento em que ele escolhe a Pizza, aparecerá uma tela com onde ele poderá fazer comentários e o preço também estará ao lado. O usuário deverá confirmar a compra da Pizza e o meio de pagamento, que terá um menu de opções. Após a confirmação do pagamento, o cliente será notificado e mostrará o tempo até a pizza ficar pronta.
 ## Entidades
 
-* Cliente
-* Produto
-* Pizza 
-* ingredientes
+* Cliente (Matheus)
+* Produto (Dayvison)
+* Pizza (Nicolas)
+* ingredientes (Bernado)
 ## Casos de uso
 
 * Cadastrar Cliente (**CRUD**)
