@@ -13,7 +13,7 @@ O usuário entra no sistema e escolhe uma pizza, separada por sabores e tamanho,
 * Cliente (Matheus)
 * Produto (Dayvison)
 * Pizza (Nicolas)
-* ingredientes (Bernado)
+* Ingredientes (Bernardo)
 ## Casos de uso
 
 * Manter Cliente (**CRUD**)
@@ -21,24 +21,36 @@ O usuário entra no sistema e escolhe uma pizza, separada por sabores e tamanho,
 * Manter Pizza (**CRUD**)
 * Manter Ingredientes (**CRUD**)
 * Manter Carrinho
-*
+* Fazer Login 
 
 ## Matrix CRUD
 Casos de Uso | Cliente | Administrador
 --------- | ------ | ------
-Manter Cliente  |   | CRUD
+Manter Cliente  | R  | CRUD
 Manter Produto  | R | CRUD
 Manter Pizza   | R| CRUD
 Manter Ingredientes |R| CRUD
 Manter Carrinho |R| CRUD
 
 
+
 ## Matriz RACI
 
 Casos de Uso | Cliente | Administrador
 --------- | ------ | ------
-Manter Cliente     | I | R / A 
-Manter Produto    | I | R / A 
-Manter Pizza    | I | R / A 
-Manter Ingredientes | I | R / A 
-Manter Carrinho | I | R / A
+Manter Cliente     |  | X
+Manter Produto    |  | X
+Manter Pizza    |  | X 
+Manter Ingredientes |  | X 
+Manter Carrinho | X | X
+Fazer Login |X |X
+
+# Priorização dos Requisitos e definição de responsáveis por entidade/funcionalidade
+Casos de Uso | Prioridade | Administrador
+--------- | ------ | ------
+Manter Cliente     | 2 | 
+Manter Produto    |  | 
+Manter Pizza    |  | 
+Manter Ingredientes |  |  
+Manter Carrinho | 1 | 
+Fazer Login | |
