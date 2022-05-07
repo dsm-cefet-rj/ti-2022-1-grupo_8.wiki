@@ -40,7 +40,7 @@ Casos de Uso | Cliente | Administrador
 --------- | ------ | ------
 Manter Cliente     |  | X
 Manter Produto    |  | X
-Manter Pizza    |  | X 
+Manter Pizza    | X | X 
 Manter Ingredientes |  | X 
 Manter Carrinho | X | X
 Fazer Login |X |X
