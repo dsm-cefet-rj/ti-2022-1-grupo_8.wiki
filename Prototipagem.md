@@ -52,7 +52,7 @@ Usando
 Casos de Uso | Prioridade | Administrador 
 --------- | ------ | ------
 Manter Cliente     | 2 | Todos
-Manter Produto    | 4 | Nycolas
+Manter Produto    | 4 | Nicolas
 Manter Pizza    | 3 | Bernardo
 Manter Ingredientes | 5 | Dayvison
 Manter Carrinho | 1 | Matheus
