@@ -46,7 +46,7 @@ Manter Carrinho | X | X
 Fazer Login |X |X
 
 # Priorização dos Requisitos e definição de responsáveis por entidade/funcionalidade
-Usando 
+Usando 1 como Prioridade máximo e 6 como Prioridade mínima, foi realizado a priorização de acordo com a necessidade do sistema.
 
 
 Casos de Uso | Prioridade | Administrador 
