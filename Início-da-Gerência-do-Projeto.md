@@ -132,3 +132,4 @@ os malefícios do software são:
 
 ### Fontes
 [Pizzaria de sucesso](https://pizzariadesucesso.com/aprenda-como-calcular-o-preco-de-custo-da-pizza-como-fazer/)
+[Planilhas de cálculo](https://docs.google.com/spreadsheets/d/1IC5qg0O5EnrUEArHDoB_gIuwuumLxNVUuYszaHXwudY/edit#gid=0)
