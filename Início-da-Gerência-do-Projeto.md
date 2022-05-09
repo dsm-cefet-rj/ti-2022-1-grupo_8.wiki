@@ -100,6 +100,7 @@ Informações | |
 Taxa Selic 2022 | 12,75%
 Taxa Mínima de aprovação | 13%
 Valor Presente Líquido | -R$ 19.723,10
+Payback | 22 meses
 
 ---
 
