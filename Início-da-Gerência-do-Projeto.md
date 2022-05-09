@@ -119,9 +119,9 @@ Os benefícios do software são:
 
 ---
 
-### Malefícios
+### Riscos
 
-os malefícios do software são: 
+os riscos do software são: 
 - Concorrência(Empresas famosas como Parmê, Pizza Hut).
 - Aumento da inflação de 1.13% em relação a abril do ano passado.
 - Reputação (credibilidade dos clientes).
