@@ -20,8 +20,8 @@ O usuário entra no sistema e escolhe uma pizza, separada por sabores e tamanho,
 * Manter Produto (**CRUD**)
 * Manter Pizza (**CRUD**)
 * Manter Ingredientes (**CRUD**)
-* Manter Carrinho
-* Fazer Login 
+* Manter Carrinho (**CRUD**)
+* Fazer Login (**CRUD**)
 
 ## Matrix CRUD
 Casos de Uso | Cliente | Administrador
@@ -51,9 +51,9 @@ Usando 1 como Prioridade máximo e 6 como Prioridade mínima, foi realizado a pr
 
 Casos de Uso | Prioridade | Administrador 
 --------- | ------ | ------
-Manter Cliente     | 2 | Todos
-Manter Produto    | 4 | Nicolas
-Manter Pizza    | 3 | Bernardo
-Manter Ingredientes | 5 | Dayvison
-Manter Carrinho | 1 | Matheus
+Manter Cliente     | 2 | Matheus
+Manter Produto    | 4 | Dayvison
+Manter Pizza    | 3 | Nycolas
+Manter Ingredientes | 5 | Bernardo
+Manter Carrinho | 1 | Todos
 Fazer Login | 6 | Todos
