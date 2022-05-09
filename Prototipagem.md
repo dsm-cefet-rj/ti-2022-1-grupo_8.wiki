@@ -41,16 +41,19 @@ Casos de Uso | Cliente | Administrador
 Manter Cliente     |  | X
 Manter Produto    |  | X
 Manter Pizza    | X | X 
-Manter Ingredientes |  | X 
+Manter Ingredientes | X | X 
 Manter Carrinho | X | X
 Fazer Login |X |X
 
 # Priorização dos Requisitos e definição de responsáveis por entidade/funcionalidade
-Casos de Uso | Prioridade | Administrador
+Usando 
+
+
+Casos de Uso | Prioridade | Administrador 
 --------- | ------ | ------
-Manter Cliente     | 2 | 
-Manter Produto    |  | 
-Manter Pizza    |  | 
-Manter Ingredientes |  |  
-Manter Carrinho | 1 | 
-Fazer Login | |
+Manter Cliente     | 2 | Todos
+Manter Produto    | 4 | Nycolas
+Manter Pizza    | 3 | Bernardo
+Manter Ingredientes | 5 | Dayvison
+Manter Carrinho | 1 | Matheus
+Fazer Login | 6 | Todos
