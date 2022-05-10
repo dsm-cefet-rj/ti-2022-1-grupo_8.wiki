@@ -28,9 +28,10 @@ Casos de Uso | Cliente | Administrador
 --------- | ------ | ------
 Manter Cliente  | R  | CRUD
 Manter Produto  | R | CRUD
-Manter Pizza   | R| CRUD
-Manter Ingredientes |R| CRUD
-Manter Carrinho |R| CRUD
+Manter Pizza   | RU| CRUD
+Manter Ingredientes |RU| CRUD
+Manter Carrinho |RU | CRUD
+Fazer Login | CRU | CRUD
 
 
 
