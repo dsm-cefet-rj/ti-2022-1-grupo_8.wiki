@@ -35,7 +35,7 @@ Fazer Login | CRU | CRUD
 
 
 
-## Matriz RACI
+## Matriz Funcionalidade
 
 Casos de Uso | Cliente | Administrador
 --------- | ------ | ------
