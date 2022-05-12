@@ -26,12 +26,15 @@ O usuário entra no sistema e escolhe uma pizza, separada por sabores e tamanho,
 ## Matrix CRUD
 Casos de Uso | Cliente | Administrador
 --------- | ------ | ------
-Manter Cliente  | R  | CRUD
+Criar Conta  | R  | CRUD
 Manter Produto  | R | CRUD
 Manter Pizza   | RU| CRUD
 Manter Ingredientes |RU| CRUD
 Manter Carrinho |RU | CRUD
 Fazer Login | CRU | CRUD
+Alterar Ingrediente |RU| CRUD
+
+
 
 
 
