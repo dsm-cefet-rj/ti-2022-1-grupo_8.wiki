@@ -31,11 +31,14 @@ Manter Produto  | R | CRUD
 Manter Pizza   | RU| CRUD
 Manter Ingredientes |RU| CRUD
 Manter Carrinho |RU | CRUD
-Fazer Login | CRU | CRUD
+Fazer Login | RU | CRUD
+Alterar Produto de Carrinho|RU| CRUD
 Alterar Ingrediente |RU| CRUD
-
-
-
+Confirmar Carrinho |RU| CRUD
+Alterar Senha |RU| CRUD
+Adicionar Ingrediente |R| CRUD
+Retirar Produto de Carrinho |RU| CRUD
+Criar Login |CRU| CRUD
 
 
 ## Matriz Funcionalidade
