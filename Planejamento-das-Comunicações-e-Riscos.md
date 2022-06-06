@@ -14,5 +14,6 @@ Regras para aproveitamento do tempo das reuniões:
 
 
 
+![Screenshot_717](https://user-images.githubusercontent.com/92063559/172076519-f2a97236-f394-459f-9e85-f06190e10886.png)
 
 
