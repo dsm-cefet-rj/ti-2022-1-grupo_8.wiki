@@ -1,7 +1,7 @@
 # Comunicações
 
 A comunicação principal será realizada através do Microsoft Teams, o servidor será organizado da seguinte forma:
-- No canal geral será feita a troca de informações sobre frontend, backend, gestão e testos exploratórios do projeto.
+- No canal geral será feita a troca de informações sobre frontend, backend, gestão e textos exploratórios do projeto.
 - Os desenvolvedores poderão entrar em contato com os gerentes para informar ocorrências/problemas urgentes.
 - A troca de informações devem ser feitas pelo servidor para que todos fiquem ciente, somente em casos de emergência seria utilizado o Whatsapp.
 - O Microsoft Teams permite atribuir tags aos membros do canal, seria possível atribuir a cada desenvolvedor ou gerente a tag correspondente a uma entidade.
