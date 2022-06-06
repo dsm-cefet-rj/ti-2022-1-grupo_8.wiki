@@ -21,5 +21,13 @@
 
 
 ## Fluxograma (Processo de detectar e corrigir bugs no código)
-![Screenshot_482](https://user-images.githubusercontent.com/92063559/169724111-2bd61170-3689-498b-8f54-97a0adc1ea6f.jpg)
 
+![Screenshot_726](https://user-images.githubusercontent.com/92063559/172085070-f9d7322e-b2be-4414-8ae4-74b519af2dcb.png)
+
+## Controle de Qualidade
+O controle de qualidade será feito por meio de testes exploratórios. Cada um dos gerentes será responsável por um desenvolvedor que é responsável por uma das entidades no projeto. 
+
+- Felipe: Realizará testes exploratórios das atividades feitas pelo Nicolas que é responsável pela entidade Pizza.
+- Marcus: Realizará testes exploratórios das atividades feitas pelo Matheus que é responsável pela entidade Cliente.
+- Thiago: Realizará testes exploratórios das atividades feitas pelo Dayvison que é responsável pela entidade Produto.
+- Wesley: Realizará testes exploratórios das atividades feitas pelo Bernardo que é responsável pela entidade Ingrediente.
