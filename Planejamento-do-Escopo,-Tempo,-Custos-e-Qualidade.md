@@ -15,11 +15,6 @@
 
 # Qualidade
 
-## Diagrama de Causa-Efeito
-![Screenshot_477](https://user-images.githubusercontent.com/92063559/169724105-04d40be3-e374-47b7-909c-ae95e3e9e37b.jpg)
-
-
-
 ## Fluxograma (Processo de detectar e corrigir bugs no código)
 
 ![Screenshot_726](https://user-images.githubusercontent.com/92063559/172085070-f9d7322e-b2be-4414-8ae4-74b519af2dcb.png)
