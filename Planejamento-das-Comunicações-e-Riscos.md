@@ -24,6 +24,6 @@ Regras para aproveitamento do tempo das reuniões:
 
 # Análise Qualitativa dos Riscos
 
-![Screenshot_722](https://user-images.githubusercontent.com/92063559/172082995-fe54c1a8-e9d5-4338-b362-2ba1c2cd4a7a.png)
-![Screenshot_725](https://user-images.githubusercontent.com/92063559/172084132-1f3a457a-ef56-429e-ba18-9707d31099f6.png)
+![Screenshot_740](https://user-images.githubusercontent.com/92063559/173418844-ba2d9be7-4c13-4c32-9f06-d0bcd25e77ac.png)
+
 
