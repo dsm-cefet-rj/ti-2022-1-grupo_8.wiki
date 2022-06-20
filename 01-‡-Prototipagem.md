@@ -45,12 +45,19 @@ Criar Login |CRU| CRUD
 
 Casos de Uso | Cliente | Administrador
 --------- | ------ | ------
-Manter Cliente     |  | X
-Manter Produto    |  | X
-Manter Pizza    | X | X 
-Manter Ingredientes | X | X 
-Manter Carrinho | X | X
-Fazer Login |X |X
+Criar Conta  | X | X
+Manter Produto  | |X
+Manter Pizza   | | X
+Manter Ingredientes |  | X
+Manter Carrinho |  | X
+Fazer Login | X | X
+Alterar Produto de Carrinho| X | X
+Alterar Ingrediente | X | X
+Confirmar Carrinho || X | X
+Alterar Senha | X | X
+Adicionar Ingrediente| X | X
+Retirar Produto de Carrinho | X | X
+Criar Login | X | X
 
 # Priorização dos Requisitos e definição de responsáveis por entidade/funcionalidade
 Usando 1 como Prioridade máximo e 6 como Prioridade mínima, foi realizado a priorização de acordo com a necessidade do sistema.
