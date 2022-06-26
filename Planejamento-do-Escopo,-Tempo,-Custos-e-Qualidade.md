@@ -1,7 +1,8 @@
 # EAP e Custos
 
 
-![EAP 1 0@2x](https://user-images.githubusercontent.com/92063559/169723478-83016c83-3ebb-4f02-b603-078cf1fe0120.png)
+![EAP 1 0](https://user-images.githubusercontent.com/92063559/175831172-b80ee325-0bca-4e3a-92cc-5d28bb84abac.png)
+
 
 
 # Escopo
