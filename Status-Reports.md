@@ -21,10 +21,10 @@ https://docs.google.com/spreadsheets/d/15utb3pglbOWRH12kz58Qz3lt3opdsjncSY0Owilq
 
 ### Report de Comunicações 27/06/2022
 
-Data | Meio de comunicação| Motivo
+Data | Meio de comunicação| Motivo | Integrantes
 --------- | ------ | ------
-26/06/2022 | Grupo Whatsapp  | Avisar que teve novas perguntas no grupo do Teams
-26/06/2022 | Microsoft Teams  | Atualização sobre a quantidade de horas gastas na semana
+26/06/2022 | Grupo Whatsapp  | Avisar que teve novas perguntas no grupo do Teams | Grupo de PSW e Gerencia
+26/06/2022 | Microsoft Teams  | Atualização sobre a quantidade de horas gastas na semana | Grupo de PSW e Gerencia
 
 ### Report de Qualidade 27/06/2022
 - Testes exploratórios sendo feitos semanalmente.
