@@ -8,8 +8,13 @@ https://docs.google.com/spreadsheets/d/1iSyQ6flyPNkLH5ml1dq9l8u4iNM45YXfsIwXHWyO
 
 # Status Report 20/06/2022
 https://docs.google.com/spreadsheets/d/1kpGHglyDynVDOLy2fSfCxhWZdGCq9GQlMxRxNddPCH0/edit#gid=0
+![Screenshot_810](https://user-images.githubusercontent.com/92063559/175972879-b372b7fd-daf5-4e31-ab57-9a9d3713d95a.png)
+![Screenshot_811](https://user-images.githubusercontent.com/92063559/175972886-71f2572a-4eae-46ef-8792-779b7e0182ab.png)
+![Screenshot_812](https://user-images.githubusercontent.com/92063559/175973141-fec87f9d-67d7-4877-85e6-71da4b43c18e.png)
 
-![Screenshot_773](https://user-images.githubusercontent.com/92063559/174641806-545f163f-a0f3-4cf4-92e9-79ba6bb99433.png)
-![Screenshot_774](https://user-images.githubusercontent.com/92063559/174641817-77e81edb-4bf1-47a0-bcf2-0660733d5396.png)
-![Screenshot_775](https://user-images.githubusercontent.com/92063559/174641826-095d66b8-ff5a-4c20-9f24-73db42962878.png)
+# Status Report 27/06/2022
+https://docs.google.com/spreadsheets/d/15utb3pglbOWRH12kz58Qz3lt3opdsjncSY0Owilqcwk/edit#gid=0
+![Screenshot_813](https://user-images.githubusercontent.com/92063559/175974660-ddeadfd5-7adb-4de5-9999-e586e8b3b94c.png)
+![Screenshot_814](https://user-images.githubusercontent.com/92063559/175974670-f9f21acc-dcf3-4d72-a683-a52fd429d377.png)
+![Screenshot_815](https://user-images.githubusercontent.com/92063559/175974675-1e228166-4b71-474a-affa-fa40539de812.png)
 
