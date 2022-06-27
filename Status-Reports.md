@@ -19,3 +19,7 @@ https://docs.google.com/spreadsheets/d/15utb3pglbOWRH12kz58Qz3lt3opdsjncSY0Owilq
 ![Screenshot_814](https://user-images.githubusercontent.com/92063559/175974670-f9f21acc-dcf3-4d72-a683-a52fd429d377.png)
 ![Screenshot_815](https://user-images.githubusercontent.com/92063559/175974675-1e228166-4b71-474a-affa-fa40539de812.png)
 
+# Report de Comunicações 27/06/2022
+
+
+
