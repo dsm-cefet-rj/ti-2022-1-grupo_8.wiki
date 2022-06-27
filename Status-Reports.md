@@ -27,7 +27,7 @@ Data | Meio de comunicação| Motivo
 26/06/2022 | Microsoft Teams  | Atualização sobre a quantidade de horas gastas na semana
 
 ### Report de Qualidade 27/06/2022
-Testes exploratórios sendo feitos semanalmente.
-Responsabilidade em comum de uma entidade entre gerente (testador da entidade) e desenvolvedor (programador da entidade) mantida.
-Integração com o mongoDB parcialmente feita (CRUD das entidades pizza, usuários, ingredientes e produtos iniciadas).
+- Testes exploratórios sendo feitos semanalmente.
+- Responsabilidade em comum de uma entidade entre gerente (testador da entidade) e desenvolvedor (programador da entidade) mantida.
+- Integração com o mongoDB parcialmente feita (CRUD das entidades pizza, usuários, ingredientes e produtos iniciadas).
 
