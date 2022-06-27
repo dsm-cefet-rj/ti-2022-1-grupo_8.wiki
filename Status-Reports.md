@@ -23,7 +23,7 @@ https://docs.google.com/spreadsheets/d/15utb3pglbOWRH12kz58Qz3lt3opdsjncSY0Owilq
 
 Data | Meio de comunicação| Motivo | Integrantes
 --------- | ------ | ------|----|
-26/06/2022 | Grupo Whatsapp  | Avisar que teve novas perguntas do grupo de gerência no grupo de psw com gerencia do Teams | Grupo de PSW e Gerencia
+26/06/2022 | Grupo Whatsapp  | Avisar que teve novas perguntas do grupo de gerência no grupo de psw com gerência do Teams | Grupo de PSW e Gerencia
 26/06/2022 | Microsoft Teams  | Atualização sobre a quantidade de horas gastas nas tarefas da semana | Grupo de PSW e Gerencia
 
 ### Report de Qualidade 27/06/2022
