@@ -10,7 +10,7 @@ https://docs.google.com/spreadsheets/d/1iSyQ6flyPNkLH5ml1dq9l8u4iNM45YXfsIwXHWyO
 https://docs.google.com/spreadsheets/d/1kpGHglyDynVDOLy2fSfCxhWZdGCq9GQlMxRxNddPCH0/edit#gid=0
 ![Screenshot_810](https://user-images.githubusercontent.com/92063559/175972879-b372b7fd-daf5-4e31-ab57-9a9d3713d95a.png)
 ![Screenshot_811](https://user-images.githubusercontent.com/92063559/175972886-71f2572a-4eae-46ef-8792-779b7e0182ab.png)
-![Screenshot_816](https://user-images.githubusercontent.com/92063559/175977303-efb90729-3cc2-488f-a570-bd4e4908bd3d.png)
+![Screenshot_820](https://user-images.githubusercontent.com/92063559/176011255-538e8a07-0775-4353-a7d9-6240ab682e0c.png)
 
 
 # Status Report 27/06/2022
@@ -19,7 +19,15 @@ https://docs.google.com/spreadsheets/d/15utb3pglbOWRH12kz58Qz3lt3opdsjncSY0Owilq
 ![Screenshot_814](https://user-images.githubusercontent.com/92063559/175974670-f9f21acc-dcf3-4d72-a683-a52fd429d377.png)
 ![Screenshot_815](https://user-images.githubusercontent.com/92063559/175974675-1e228166-4b71-474a-affa-fa40539de812.png)
 
-# Report de Comunicações 27/06/2022
+### Report de Comunicações 27/06/2022
 
+Data | Meio de comunicação| Motivo
+--------- | ------ | ------
+26/06/2022 | Grupo Whatsapp  | Avisar que teve novas perguntas no grupo do Teams
+26/06/2022 | Microsoft Teams  | Atualização sobre a quantidade de horas gastas na semana
 
+### Report de Qualidade 27/06/2022
+Testes exploratórios sendo feitos semanalmente.
+Responsabilidade em comum de uma entidade entre gerente (testador da entidade) e desenvolvedor (programador da entidade) mantida.
+Integração com o mongoDB parcialmente feita (CRUD das entidades pizza, usuários, ingredientes e produtos iniciadas).
 
