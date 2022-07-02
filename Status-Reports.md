@@ -19,12 +19,14 @@ https://docs.google.com/spreadsheets/d/15utb3pglbOWRH12kz58Qz3lt3opdsjncSY0Owilq
 ![Screenshot_814](https://user-images.githubusercontent.com/92063559/175974670-f9f21acc-dcf3-4d72-a683-a52fd429d377.png)
 ![Screenshot_815](https://user-images.githubusercontent.com/92063559/175974675-1e228166-4b71-474a-affa-fa40539de812.png)
 
-### Report de Comunicações 27/06/2022
+### Report de Comunicações
 
 Data | Meio de comunicação| Motivo | Integrantes
 --------- | ------ | ------|----|
 26/06/2022 | Grupo Whatsapp  | Avisar que teve novas perguntas do grupo de gerência no grupo de PSW com gerência do Teams | Grupo de PSW e Gerencia
 26/06/2022 | Microsoft Teams  | Atualização sobre a quantidade de horas gastas nas tarefas da semana | Grupo de PSW e Gerencia
+02/07/2022 | Grupo Whatsapp  | Avisar que sobre reunião no Teams| Grupo de PSW e Gerencia
+02/07/2022 | Microsoft Teams  | Fazer reunião de Status Report da semana| Grupo de PSW e Gerencia
 
 ### Report de Qualidade 27/06/2022
 - Testes exploratórios sendo feitos semanalmente.
