@@ -33,3 +33,11 @@ Data | Meio de comunicação| Motivo | Integrantes
 - Responsabilidade em comum de uma entidade entre gerente (testador da entidade) e desenvolvedor (programador da entidade) mantida.
 - Integração com o MongoDB parcialmente feita (CRUD das entidades pizza, usuários, ingredientes e produtos iniciadas).
 
+### Report de Qualidade 03/07/2022
+- [Testes exploratórios de Ingrediente](https://cefetrjbr.sharepoint.com/:v:/r/sites/TI-2022-1Grupo8/Documentos%20Compartilhados/General/Recordings/Entidade%20Ingrediente.mp4?csf=1&web=1&e=CFvoPs)
+- [Testes exploratórios de Pizza](https://cefetrjbr.sharepoint.com/:v:/r/sites/TI-2022-1Grupo8/Documentos%20Compartilhados/General/Recordings/Entidade%20Pizza.mp4?csf=1&web=1&e=DyajRI)
+- Integração com o MongoDB em andamento (CRUD das entidades pizza, usuários, ingredientes e produtos iniciadas).
+- Bug upload imagem de pizza
+- Não é possível adicionar/editar/deletar ingredientes (modo Administrador)
+- Não é possível adicionar/editar Pizza (modo Administrador)
+- Bug ao finalizar compra dos pedidos
