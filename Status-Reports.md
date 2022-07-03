@@ -16,9 +16,9 @@ https://docs.google.com/spreadsheets/d/1kpGHglyDynVDOLy2fSfCxhWZdGCq9GQlMxRxNddP
 
 # Status Report 27/06/2022
 https://docs.google.com/spreadsheets/d/15utb3pglbOWRH12kz58Qz3lt3opdsjncSY0Owilqcwk/edit#gid=0
-![Screenshot_813](https://user-images.githubusercontent.com/92063559/175974660-ddeadfd5-7adb-4de5-9999-e586e8b3b94c.png)
-![Screenshot_814](https://user-images.githubusercontent.com/92063559/175974670-f9f21acc-dcf3-4d72-a683-a52fd429d377.png)
-![Screenshot_839](https://user-images.githubusercontent.com/92063559/177060148-079545ff-dab5-4e99-83c0-3a72eaba7079.png)
+![Screenshot_842](https://user-images.githubusercontent.com/92063559/177060324-dd2ab061-94e8-499e-9888-a92e7fe38984.png)
+![Screenshot_843](https://user-images.githubusercontent.com/92063559/177060327-7f1a1da9-29c1-4331-933c-50cbfcef428f.png)
+![Screenshot_844](https://user-images.githubusercontent.com/92063559/177060331-6f82019f-f073-4f09-808c-e31d65df4ecd.png)
 
 
 ### Report de Comunicações 27/06/2022
