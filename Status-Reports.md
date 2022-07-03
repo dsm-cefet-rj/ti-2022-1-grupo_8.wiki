@@ -19,7 +19,7 @@ https://docs.google.com/spreadsheets/d/15utb3pglbOWRH12kz58Qz3lt3opdsjncSY0Owilq
 ![Screenshot_814](https://user-images.githubusercontent.com/92063559/175974670-f9f21acc-dcf3-4d72-a683-a52fd429d377.png)
 ![Screenshot_815](https://user-images.githubusercontent.com/92063559/175974675-1e228166-4b71-474a-affa-fa40539de812.png)
 
-### Report de Comunicações
+### Report de Comunicações 27/06/2022
 
 Data | Meio de comunicação| Motivo | Integrantes
 --------- | ------ | ------|----|
@@ -32,6 +32,19 @@ Data | Meio de comunicação| Motivo | Integrantes
 - Testes exploratórios sendo feitos semanalmente.
 - Responsabilidade em comum de uma entidade entre gerente (testador da entidade) e desenvolvedor (programador da entidade) mantida.
 - Integração com o MongoDB parcialmente feita (CRUD das entidades pizza, usuários, ingredientes e produtos iniciadas).
+
+# Status Report 04/07/2022
+![Screenshot_836](https://user-images.githubusercontent.com/92063559/177059990-2ab21fc8-7db3-4274-ab0d-520333cf5024.png)
+![Screenshot_837](https://user-images.githubusercontent.com/92063559/177059993-3ff3e986-2181-4651-be1b-af848fb84cf4.png)
+![Screenshot_838](https://user-images.githubusercontent.com/92063559/177059997-82a0c7d0-4ce1-4d97-849d-36670a32d77b.png)
+
+
+
+Data | Meio de comunicação| Motivo | Integrantes
+--------- | ------ | ------|----|
+02/07/2022 | Grupo Whatsapp  | Avisar que sobre reunião no Teams| Grupo de PSW e Gerencia
+02/07/2022 | Microsoft Teams  | Fazer reunião de Status Report da semana| Grupo de PSW e Gerencia
+
 
 ### Report de Qualidade 03/07/2022
 - [Testes exploratórios de Ingrediente](https://cefetrjbr.sharepoint.com/:v:/r/sites/TI-2022-1Grupo8/Documentos%20Compartilhados/General/Recordings/Entidade%20Ingrediente.mp4?csf=1&web=1&e=CFvoPs)
