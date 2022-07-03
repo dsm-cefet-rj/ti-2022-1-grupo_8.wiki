@@ -25,8 +25,6 @@ Data | Meio de comunicação| Motivo | Integrantes
 --------- | ------ | ------|----|
 26/06/2022 | Grupo Whatsapp  | Avisar que teve novas perguntas do grupo de gerência no grupo de PSW com gerência do Teams | Grupo de PSW e Gerencia
 26/06/2022 | Microsoft Teams  | Atualização sobre a quantidade de horas gastas nas tarefas da semana | Grupo de PSW e Gerencia
-02/07/2022 | Grupo Whatsapp  | Avisar que sobre reunião no Teams| Grupo de PSW e Gerencia
-02/07/2022 | Microsoft Teams  | Fazer reunião de Status Report da semana| Grupo de PSW e Gerencia
 
 ### Report de Qualidade 27/06/2022
 - Testes exploratórios sendo feitos semanalmente.
@@ -34,11 +32,13 @@ Data | Meio de comunicação| Motivo | Integrantes
 - Integração com o MongoDB parcialmente feita (CRUD das entidades pizza, usuários, ingredientes e produtos iniciadas).
 
 # Status Report 04/07/2022
+https://docs.google.com/spreadsheets/d/1e7hWkmDuX89wtkU7BCC8nYKPi5It-vEfaRD8Agqylwo/edit#gid=0
 ![Screenshot_836](https://user-images.githubusercontent.com/92063559/177059990-2ab21fc8-7db3-4274-ab0d-520333cf5024.png)
 ![Screenshot_837](https://user-images.githubusercontent.com/92063559/177059993-3ff3e986-2181-4651-be1b-af848fb84cf4.png)
 ![Screenshot_838](https://user-images.githubusercontent.com/92063559/177059997-82a0c7d0-4ce1-4d97-849d-36670a32d77b.png)
 
 
+### Report de Comunicações 04/07/2022
 
 Data | Meio de comunicação| Motivo | Integrantes
 --------- | ------ | ------|----|
@@ -47,6 +47,7 @@ Data | Meio de comunicação| Motivo | Integrantes
 
 
 ### Report de Qualidade 03/07/2022
+
 - [Testes exploratórios de Ingrediente](https://cefetrjbr.sharepoint.com/:v:/r/sites/TI-2022-1Grupo8/Documentos%20Compartilhados/General/Recordings/Entidade%20Ingrediente.mp4?csf=1&web=1&e=CFvoPs)
 - [Testes exploratórios de Pizza](https://cefetrjbr.sharepoint.com/:v:/r/sites/TI-2022-1Grupo8/Documentos%20Compartilhados/General/Recordings/Entidade%20Pizza.mp4?csf=1&web=1&e=DyajRI)
 - Integração com o MongoDB em andamento (CRUD das entidades pizza, usuários, ingredientes e produtos iniciadas).
