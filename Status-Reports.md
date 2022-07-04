@@ -36,7 +36,7 @@ Data | Meio de comunicação| Motivo | Integrantes
 # Status Report 04/07/2022
 https://docs.google.com/spreadsheets/d/1e7hWkmDuX89wtkU7BCC8nYKPi5It-vEfaRD8Agqylwo/edit#gid=0
 
-![Screenshot_849](https://user-images.githubusercontent.com/92063559/177210611-f6149c5e-7820-4477-bdb4-93f4ba464353.png)
+![Screenshot_851](https://user-images.githubusercontent.com/92063559/177210788-50c20f17-4442-46bf-8ea5-afc5919041cd.png)
 ![Screenshot_847](https://user-images.githubusercontent.com/92063559/177209544-ba15f733-3335-42aa-b976-ea3065cf34d3.png)
 ![Screenshot_848](https://user-images.githubusercontent.com/92063559/177209550-f95e38a6-d585-4744-bf2a-d929b490644f.png)
 
@@ -50,7 +50,7 @@ Data | Meio de comunicação| Motivo | Integrantes
 02/07/2022 | Microsoft Teams  | Fazer reunião de Status Report da semana| Grupo de PSW e Gerencia
 
 
-### Report de Qualidade 03/07/2022
+### Report de Qualidade 04/07/2022
 - [Testes exploratórios de Cliente](https://cefetrjbr.sharepoint.com/:v:/r/sites/TI-2022-1Grupo8/Documentos%20Compartilhados/General/Recordings/Entidade%20Cliente.mp4?csf=1&web=1&e=5s21DE)
 - [Testes exploratórios de Produto](https://cefetrjbr.sharepoint.com/:v:/r/sites/TI-2022-1Grupo8/Documentos%20Compartilhados/General/Recordings/Entidade%20Produtos.mp4?csf=1&web=1&e=yLWdKg)
 - [Testes exploratórios de Ingrediente](https://cefetrjbr.sharepoint.com/:v:/r/sites/TI-2022-1Grupo8/Documentos%20Compartilhados/General/Recordings/Entidade%20Ingrediente.mp4?csf=1&web=1&e=CFvoPs)
