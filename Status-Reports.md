@@ -35,7 +35,8 @@ Data | Meio de comunicação| Motivo | Integrantes
 
 # Status Report 04/07/2022
 https://docs.google.com/spreadsheets/d/1e7hWkmDuX89wtkU7BCC8nYKPi5It-vEfaRD8Agqylwo/edit#gid=0
-![Screenshot_836](https://user-images.githubusercontent.com/92063559/177059990-2ab21fc8-7db3-4274-ab0d-520333cf5024.png)
+
+![Screenshot_849](https://user-images.githubusercontent.com/92063559/177210611-f6149c5e-7820-4477-bdb4-93f4ba464353.png)
 ![Screenshot_847](https://user-images.githubusercontent.com/92063559/177209544-ba15f733-3335-42aa-b976-ea3065cf34d3.png)
 ![Screenshot_848](https://user-images.githubusercontent.com/92063559/177209550-f95e38a6-d585-4744-bf2a-d929b490644f.png)
 
