@@ -36,8 +36,9 @@ Data | Meio de comunicação| Motivo | Integrantes
 # Status Report 04/07/2022
 https://docs.google.com/spreadsheets/d/1e7hWkmDuX89wtkU7BCC8nYKPi5It-vEfaRD8Agqylwo/edit#gid=0
 ![Screenshot_836](https://user-images.githubusercontent.com/92063559/177059990-2ab21fc8-7db3-4274-ab0d-520333cf5024.png)
-![Screenshot_837](https://user-images.githubusercontent.com/92063559/177059993-3ff3e986-2181-4651-be1b-af848fb84cf4.png)
-![Screenshot_838](https://user-images.githubusercontent.com/92063559/177059997-82a0c7d0-4ce1-4d97-849d-36670a32d77b.png)
+![Screenshot_847](https://user-images.githubusercontent.com/92063559/177209544-ba15f733-3335-42aa-b976-ea3065cf34d3.png)
+![Screenshot_848](https://user-images.githubusercontent.com/92063559/177209550-f95e38a6-d585-4744-bf2a-d929b490644f.png)
+
 
 
 ### Report de Comunicações 04/07/2022
@@ -49,11 +50,15 @@ Data | Meio de comunicação| Motivo | Integrantes
 
 
 ### Report de Qualidade 03/07/2022
-
+- [Testes exploratórios de Cliente](https://cefetrjbr.sharepoint.com/:v:/r/sites/TI-2022-1Grupo8/Documentos%20Compartilhados/General/Recordings/Entidade%20Cliente.mp4?csf=1&web=1&e=5s21DE)
+- [Testes exploratórios de Produto](https://cefetrjbr.sharepoint.com/:v:/r/sites/TI-2022-1Grupo8/Documentos%20Compartilhados/General/Recordings/Entidade%20Produtos.mp4?csf=1&web=1&e=yLWdKg)
 - [Testes exploratórios de Ingrediente](https://cefetrjbr.sharepoint.com/:v:/r/sites/TI-2022-1Grupo8/Documentos%20Compartilhados/General/Recordings/Entidade%20Ingrediente.mp4?csf=1&web=1&e=CFvoPs)
 - [Testes exploratórios de Pizza](https://cefetrjbr.sharepoint.com/:v:/r/sites/TI-2022-1Grupo8/Documentos%20Compartilhados/General/Recordings/Entidade%20Pizza.mp4?csf=1&web=1&e=DyajRI)
+
 - Integração com o MongoDB em andamento (CRUD das entidades pizza, usuários, ingredientes e produtos iniciadas).
 - Bug upload imagem de pizza
 - Não é possível adicionar/editar/deletar ingredientes (modo Administrador)
 - Não é possível adicionar/editar Pizza (modo Administrador)
+- Não é possível adicionar/atualizar/remover os produtos (modo Administrador)
 - Bug ao finalizar compra dos pedidos
+
