@@ -89,8 +89,8 @@ https://docs.google.com/spreadsheets/d/1azJ3OL62utvYG63N_UzOYe0gObvzDeVGMRxuvbbY
 
 Data | Meio de comunicação| Motivo | Integrantes
 --------- | ------ | ------|----|
-02/07/2022 | Grupo Whatsapp  | Avisar sobre perguntas feitas no Teams | Grupo de PSW e Gerencia
-02/07/2022 | Microsoft Teams  | Resposta do grupo de PSW sobre as dúvidas | Grupo de PSW e Gerencia
+10/07/2022 | Grupo Whatsapp  | Avisar sobre as perguntas feitas no Teams | Grupo de PSW e Gerência
+10/07/2022 | Microsoft Teams  | Resposta do grupo de PSW sobre as dúvidas | Grupo de PSW e Gerência
 
 
 ### Report de Qualidade 11/07/2022
@@ -110,12 +110,12 @@ Data | Meio de comunicação| Motivo | Integrantes
 - resolvido bug ao adicionar imagem de pizza como administrador
 - ao pedir uma pizza como cliente é criado um pedido pendente para o funcionário
 
-### Report de Riscos
+### Report de Riscos 11/07/2022
 
 ![Screenshot_867](https://user-images.githubusercontent.com/92063559/178165018-0f3a11e7-5b93-4d7f-8176-20fb9f87b214.png)
 
 
-### Report de Partes Interessadas
+### Report de Partes Interessadas 11/07/2022
 
 ![Screenshot_866](https://user-images.githubusercontent.com/92063559/178165024-d2fc5900-56d4-4a52-b5ae-fe2ba132162c.png)
 
