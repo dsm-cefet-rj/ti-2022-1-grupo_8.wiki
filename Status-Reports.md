@@ -2,7 +2,6 @@
 
 # Status Report 13/06/2022
 
-https://docs.google.com/spreadsheets/d/1iSyQ6flyPNkLH5ml1dq9l8u4iNM45YXfsIwXHWyOrwk/edit#gid=0
 
 ![Screenshot_769](https://user-images.githubusercontent.com/92063559/174635076-89f0bb8a-272f-44d7-99ec-a8f2af7f3193.png)
 ![Screenshot_770](https://user-images.githubusercontent.com/92063559/174635088-853639e9-56fb-41dd-b6c5-17dda16e255d.png)
@@ -21,7 +20,7 @@ https://docs.google.com/spreadsheets/d/1kpGHglyDynVDOLy2fSfCxhWZdGCq9GQlMxRxNddP
 <hr/>
 
 # Status Report 27/06/2022
-https://docs.google.com/spreadsheets/d/15utb3pglbOWRH12kz58Qz3lt3opdsjncSY0Owilqcwk/edit#gid=0
+
 ![Screenshot_842](https://user-images.githubusercontent.com/92063559/177060324-dd2ab061-94e8-499e-9888-a92e7fe38984.png)
 ![Screenshot_843](https://user-images.githubusercontent.com/92063559/177060327-7f1a1da9-29c1-4331-933c-50cbfcef428f.png)
 ![Screenshot_844](https://user-images.githubusercontent.com/92063559/177060331-6f82019f-f073-4f09-808c-e31d65df4ecd.png)
@@ -43,7 +42,7 @@ Data | Meio de comunicação| Motivo | Integrantes
 <hr/>
 
 # Status Report 04/07/2022
-https://docs.google.com/spreadsheets/d/1e7hWkmDuX89wtkU7BCC8nYKPi5It-vEfaRD8Agqylwo/edit#gid=0
+
 
 ![Screenshot_851](https://user-images.githubusercontent.com/92063559/177210788-50c20f17-4442-46bf-8ea5-afc5919041cd.png)
 ![Screenshot_847](https://user-images.githubusercontent.com/92063559/177209544-ba15f733-3335-42aa-b976-ea3065cf34d3.png)
@@ -75,7 +74,12 @@ Data | Meio de comunicação| Motivo | Integrantes
 <br>
 <hr/>
 
+
+
 # Status Report 11/07/2022
+
+https://docs.google.com/spreadsheets/d/1azJ3OL62utvYG63N_UzOYe0gObvzDeVGMRxuvbbYPoU/edit?usp=sharing
+
 ![Screenshot_863](https://user-images.githubusercontent.com/92063559/178164679-d1ea4799-e26d-4794-8901-d0f8c6fb9df1.png)
 ![Screenshot_864](https://user-images.githubusercontent.com/92063559/178164681-c66f1aed-927f-4e6f-b368-ac06c352755e.png)
 ![Screenshot_865](https://user-images.githubusercontent.com/92063559/178164684-e16d0379-0002-4259-bdf5-b95dc4c1b04f.png)
