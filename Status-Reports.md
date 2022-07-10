@@ -11,7 +11,7 @@
 <hr/>
 
 # Status Report 20/06/2022
-https://docs.google.com/spreadsheets/d/1kpGHglyDynVDOLy2fSfCxhWZdGCq9GQlMxRxNddPCH0/edit#gid=0
+
 ![Screenshot_810](https://user-images.githubusercontent.com/92063559/175972879-b372b7fd-daf5-4e31-ab57-9a9d3713d95a.png)
 ![Screenshot_811](https://user-images.githubusercontent.com/92063559/175972886-71f2572a-4eae-46ef-8792-779b7e0182ab.png)
 ![Screenshot_840](https://user-images.githubusercontent.com/92063559/177060146-8b051ccc-ea51-45eb-9a05-097a784ef359.png)
