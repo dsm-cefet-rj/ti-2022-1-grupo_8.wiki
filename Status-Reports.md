@@ -94,7 +94,7 @@ Data | Meio de comunicação| Motivo | Integrantes
 
 
 ### Report de Qualidade 11/07/2022
-- [Testes exploratórios de Cliente]()
+- [Testes exploratórios de Cliente](https://cefetrjbr.sharepoint.com/:v:/r/sites/TI-2022-1Grupo8/Documentos%20Compartilhados/General/Recordings/10072022/Entidade%20Usu%C3%A1rio.mp4?csf=1&web=1&e=yGENQo)
 - [Testes exploratórios de Pizza](https://cefetrjbr.sharepoint.com/:v:/r/sites/TI-2022-1Grupo8/Documentos%20Compartilhados/General/Recordings/10072022/Entidade%20Pizza%20.mp4?csf=1&web=1&e=cOVmdL)
 - [Testes exploratórios de Ingrediente](https://cefetrjbr.sharepoint.com/:v:/r/sites/TI-2022-1Grupo8/Documentos%20Compartilhados/General/Recordings/10072022/Entidade%20Ingrediente.mp4?csf=1&web=1&e=pjDSoR)
 - [Testes exploratórios de Produto](https://cefetrjbr.sharepoint.com/:v:/r/sites/TI-2022-1Grupo8/Documentos%20Compartilhados/General/Recordings/10072022/Entidade%20Produto.mp4?csf=1&web=1&e=Cxim0m)
