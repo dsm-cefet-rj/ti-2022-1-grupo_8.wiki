@@ -117,7 +117,7 @@ Data | Meio de comunicação| Motivo | Integrantes
 
 ### Report de Partes Interessadas 11/07/2022
 
-![Screenshot_866](https://user-images.githubusercontent.com/92063559/178165024-d2fc5900-56d4-4a52-b5ae-fe2ba132162c.png)
 
+![Screenshot_895](https://user-images.githubusercontent.com/92063559/179567239-4d6c2c87-7bc0-49b8-ae84-0412903b4460.png)
 
 
