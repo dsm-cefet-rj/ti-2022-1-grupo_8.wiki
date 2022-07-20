@@ -36,7 +36,7 @@ Alterar Produto de Carrinho|RU| CRUD
 Alterar Ingrediente |RU| CRUD
 Confirmar Carrinho |RU| CRUD
 Alterar Senha |RU| CRUD
-Adicionar Ingrediente |R| CRUD
+Adicionar Ingrediente na Pizza |R| CRUD
 Retirar Produto de Carrinho |RU| CRUD
 Criar Login |CRU| CRUD
 
@@ -55,7 +55,7 @@ Alterar Produto de Carrinho| X | X
 Alterar Ingrediente | X | X
 Confirmar Carrinho || X | X
 Alterar Senha | X | X
-Adicionar Ingrediente| X | X
+Adicionar Ingrediente na Pizza| X | X
 Retirar Produto de Carrinho | X | X
 Criar Login | X | X
 
@@ -65,9 +65,25 @@ Usando 1 como Prioridade máximo e 6 como Prioridade mínima, foi realizado a pr
 
 Casos de Uso | Prioridade | Administrador 
 --------- | ------ | ------
-Manter Cliente     | 2 | Matheus
-Manter Produto    | 4 | Dayvison
-Manter Pizza    | 3 | Nycolas
-Manter Ingredientes | 5 | Bernardo
 Manter Carrinho | 1 | Todos
+Manter Cliente     | 2 | Matheus
+Manter Pizza    | 3 | Nycolas
+Manter Produto    | 4 | Dayvison
+Manter Ingredientes | 5 | Bernardo
 Fazer Login | 6 | Todos
+
+
+Criar Conta  | 1  | Matheus
+Criar Produto  | 2 | Dayvison
+Criar Ingredientes |3| Bernardo
+Criar Pizza   | 4 | Nycolas
+Criar Carrinho | 5 | Todos
+Fazer Login | 6 | Matheus
+Alterar Produto de Carrinho | 7| Todos
+Alterar Ingrediente |8| Bernardo
+Confirmar Carrinho |9| Todos
+Alterar Senha |10| Matheus
+Adicionar Ingrediente na Pizza |11| Bernardo
+Retirar Produto de Carrinho |12| Todos
+Criar Login de Administrador | 13 | Todos
+Confirmar Pizza | 14 | Nycolas
