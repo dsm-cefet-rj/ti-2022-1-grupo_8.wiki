@@ -27,7 +27,7 @@ O usuário entra no sistema e escolhe uma pizza, separada por sabores e tamanho,
 ## Matrix CRUD
 Casos de Uso | Cliente | Administrador
 --------- | ------ | ------
-Criar Conta  | R  | CRUD
+Criar Login  | R  | CRUD
 Manter Produto  | R | CRUD
 Manter Pizza   | RU| CRUD
 Manter Ingredientes |RU| CRUD
@@ -39,26 +39,25 @@ Confirmar Carrinho |RU| CRUD
 Alterar Senha |RU| CRUD
 Adicionar Ingrediente na Pizza |R| CRUD
 Retirar Produto de Carrinho |RU| CRUD
-Criar Login |CRU| CRUD
-
+Criar Login de Administrador | R  | CRUD
+Confirmar Pizza | R | CRUD
 
 ## Matriz Funcionalidade
 
 Casos de Uso | Cliente | Administrador
 --------- | ------ | ------
-Criar Conta  | X | 
-Manter Produto  | |X
+Criar Conta  | X | x
+Manter Produto  |  |X
 Manter Pizza   | | X
 Manter Ingredientes |  | X
 Manter Carrinho |  | X
 Fazer Login | X | X
-Alterar Produto de Carrinho| X | 
-Alterar Ingrediente | X | 
+Alterar Produto de Carrinho| X |  
+Alterar Ingrediente na Pizza | X |  
 Confirmar Carrinho | X | 
 Alterar Senha | X | 
 Adicionar Ingrediente na Pizza| X | 
 Retirar Produto de Carrinho | X | 
-Criar Login | X | 
 Criar Login de Administrador |  | X
 Confirmar Pizza |  | X
 
@@ -69,7 +68,7 @@ Usando 1 como Prioridade máxima e 14 como Prioridade mínima, foi realizado a p
 
 Casos de Uso | Prioridade | Administrador 
 --------- | ------ | ------
-Criar Conta  | 1  | Matheus
+Criar Login  | 1  | Matheus
 Criar Produto  | 2 | Dayvison
 Criar Ingredientes |3| Bernardo
 Criar Pizza   | 4 | Nycolas
