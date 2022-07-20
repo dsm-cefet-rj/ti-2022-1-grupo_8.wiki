@@ -46,19 +46,19 @@ Criar Login |CRU| CRUD
 
 Casos de Uso | Cliente | Administrador
 --------- | ------ | ------
-Criar Conta  | X | X
+Criar Conta  | X | 
 Manter Produto  | |X
 Manter Pizza   | | X
 Manter Ingredientes |  | X
 Manter Carrinho |  | X
 Fazer Login | X | X
-Alterar Produto de Carrinho| X | X
-Alterar Ingrediente | X | X
-Confirmar Carrinho || X | X
-Alterar Senha | X | X
-Adicionar Ingrediente na Pizza| X | X
-Retirar Produto de Carrinho | X | X
-Criar Login | X | X
+Alterar Produto de Carrinho| X | 
+Alterar Ingrediente | X | 
+Confirmar Carrinho | X | 
+Alterar Senha | X | 
+Adicionar Ingrediente na Pizza| X | 
+Retirar Produto de Carrinho | X | 
+Criar Login | X | 
 Criar Login de Administrador |  | X
 Confirmar Pizza |  | X
 
