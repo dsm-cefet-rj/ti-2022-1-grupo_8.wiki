@@ -65,14 +65,6 @@ Usando 1 como Prioridade máximo e 6 como Prioridade mínima, foi realizado a pr
 
 Casos de Uso | Prioridade | Administrador 
 --------- | ------ | ------
-Manter Carrinho | 1 | Todos
-Manter Cliente     | 2 | Matheus
-Manter Pizza    | 3 | Nycolas
-Manter Produto    | 4 | Dayvison
-Manter Ingredientes | 5 | Bernardo
-Fazer Login | 6 | Todos
-
-
 Criar Conta  | 1  | Matheus
 Criar Produto  | 2 | Dayvison
 Criar Ingredientes |3| Bernardo
