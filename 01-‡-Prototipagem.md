@@ -58,9 +58,11 @@ Alterar Senha | X | X
 Adicionar Ingrediente na Pizza| X | X
 Retirar Produto de Carrinho | X | X
 Criar Login | X | X
+Criar Login de Administrador |  | X
+Confirmar Pizza |  | X
 
 # Priorização dos Requisitos e definição de responsáveis por entidade/funcionalidade
-Usando 1 como Prioridade máxima e 15 como Prioridade mínima, foi realizado a priorização de acordo com a necessidade do sistema e de funcionamento base.
+Usando 1 como Prioridade máxima e 14 como Prioridade mínima, foi realizado a priorização de acordo com a necessidade do sistema e de funcionamento base.
 
 
 
