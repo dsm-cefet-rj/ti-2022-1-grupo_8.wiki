@@ -14,6 +14,7 @@ O usuário entra no sistema e escolhe uma pizza, separada por sabores e tamanho,
 * Produto (Dayvison)
 * Pizza (Nicolas)
 * Ingredientes (Bernardo)
+* Carrinho (Todos)
 ## Casos de uso
 
 * Manter Cliente (**CRUD**)
