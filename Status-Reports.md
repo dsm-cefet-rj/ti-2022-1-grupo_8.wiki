@@ -120,4 +120,6 @@ Data | Meio de comunicação| Motivo | Integrantes
 
 ![Screenshot_895](https://user-images.githubusercontent.com/92063559/179567239-4d6c2c87-7bc0-49b8-ae84-0412903b4460.png)
 
+#Status Report 18/07/2022
 
+https://docs.google.com/spreadsheets/d/1MfAM8qPoIzn50B0l6vTycJrTYWDaYS18P67aMWrbd2k/edit#gid=0
